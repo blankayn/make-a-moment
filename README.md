@@ -1,4 +1,2 @@
 a online photobooth
-aaa
-agg woow
-woa
+aawoa
